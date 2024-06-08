@@ -1,0 +1,2 @@
+At this point in time, the Token uses OpenZeppelins ERC20 contract as basis and eth-brownie as dev framework.
+Please update this page if additional dependencies are added or dependencies are made redundant
