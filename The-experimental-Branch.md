@@ -1,0 +1,1 @@
+This branch is meant for use as a place for experimental code like a different smartcontract, implementation of defi or anything in need of genuine testing wich could affect the code in a strong manner.
